@@ -1,8 +1,8 @@
 {
-  "live_enabled": true,
+  "live_enabled": false,
   "kill_switch": false,
-  "daily_post_count": 24,
-  "last_reset_date": "2026-12-12",
+  "daily_post_count": 0,
+  "last_reset_date": "2026-12-13",
   "recent_post_times": [
     "2026-12-12T23:31:54.626558+00:00"
   ]
