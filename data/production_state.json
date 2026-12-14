@@ -1,10 +1,9 @@
 {
-  "live_enabled": true,
+  "live_enabled": false,
   "kill_switch": false,
   "daily_post_count": 3,
   "last_reset_date": "2026-12-14",
   "recent_post_times": [
-    "2026-12-14T00:36:19.607002+00:00",
     "2026-12-14T01:31:57.296653+00:00"
   ]
 }
